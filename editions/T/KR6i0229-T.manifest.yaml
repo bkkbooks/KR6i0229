@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6i0229/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0229/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說嗟韈曩法天子受三歸依獲免惡道經
+  identifiers:
+    krp: KR6i0229
+    cbeta: T15n0595
+    cbeta_old_id: T15n0595
+    authorityid: CA0001572
+    json_key: T0595
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0595.xml
+    old_id: T15n0595
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0229_000-T.yaml, hash: 'sha256:1b72cefa7a072fecd99c80a702047c49e320072223a1d4cd3ecfcefa69be36c6'}
+  - {seq: 1, filename: KR6i0229_001-T.yaml, hash: 'sha256:00e0e662714ab3d74da4822cf4aca9baacb71ab2c8d0ea302f90810c4200b480'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0229_000-T.markers.yaml, hash: 'sha256:9197841bdbca4420cb309dc5cf0a0e05df439382e8b0d096c2ce3623edc00511'}
+  - {seq: 1, role: markers, filename: assets/KR6i0229_001-T.markers.yaml, hash: 'sha256:e7f0d77a661da0b27e440096172eaab44be181e3e37d90cbf39f1a7793f04d5d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0229_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1281
+  label: '佛說嗟韈曩法天子受三歸依獲
+
+    免惡道經'
+  type: juan
+  level: 1
+hash: sha256:b508ef60f9206655a351c8664950c7e81620602bdb3f343ec590aedc49bee799
