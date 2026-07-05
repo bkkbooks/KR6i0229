@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0229_000.yaml, hash: 'sha256:1b72cefa7a072fecd99c80a702047c49e320072223a1d4cd3ecfcefa69be36c6'}
-  - {seq: 1, filename: KR6i0229_001.yaml, hash: 'sha256:0b52898d8d63bf4be64419ba557a55b95e696edc2f36530eaf736c7003f248b1'}
+  - {seq: 1, filename: KR6i0229_001.yaml, hash: 'sha256:00e0e662714ab3d74da4822cf4aca9baacb71ab2c8d0ea302f90810c4200b480'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0229_001.markers.yaml, hash: 'sha256:5d741e763ff1fa090d34e7f9e538f5e7bbd427ae433fcd8407e89062ba6cf00f'}
+  - {seq: 0, role: markers, filename: assets/KR6i0229_000.markers.yaml, hash: 'sha256:f6623342d795cb7692b88eb144811add65714532f2918f4e1b2e1ef197946b1a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0229_001.markers.yaml, hash: 'sha256:056e7d9040889e0155a4d818da40f451043de6f055926601038fec8682aac11f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     免惡道經'
   type: juan
   level: 1
-hash: sha256:1a033424f53baf4ba3d8eb27dda01b6ecef87803bc8d95165f528df5edd18914
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c125adbc36c366d534e0274f0934ae17788facb478a6e2dffbd66bbc9b4fe23f
